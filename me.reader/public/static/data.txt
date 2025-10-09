@@ -1,0 +1,14 @@
+DB_host = MySQL-8.4
+DB_dbname = readerDB
+DB_user = root
+DB_pass = 
+DB_charset = utf8mb4
+ADMIN_SESSION_ = admin_logged_in
+USER_SESSION_ = user_logged_in
+USER_SESSION_NAME_ = user_name_logged_in
+USER_NAME_ = name
+UUID_ = uuid
+for_users = /sys/super-security/for-users.php
+for_admins = /sys/super-security/for-admins.php
+admin_perm = 2
+user_perm = 1

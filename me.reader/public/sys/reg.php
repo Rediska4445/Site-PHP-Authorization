@@ -81,18 +81,12 @@
     </button>
 
     <?php
-        require_once $_SERVER['DOCUMENT_ROOT'] . '/index.php';
+        require_once $_SERVER['DOCUMENT_ROOT'] . '/data.php';
 
         $login = isset($_POST['login']) ? trim($_POST['login']) : '';
         $pass = isset($_POST['pass']) ? trim($_POST['pass']) : '';
 
         if ($login !== '' && $pass !== '') {
-            $DB_host = 'MySQL-8.4';
-            $DB_dbname = 'readerDB';
-            $DB_user = 'root';
-            $DB_pass = '';
-            $DB_charset = 'utf8mb4';
-
             $DB_dsn = "mysql:host=$DB_host;dbname=$DB_dbname;charset=$DB_charset";
 
             $DB_options = [
